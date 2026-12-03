@@ -20,13 +20,19 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+- kettle-jem-template-20261025-001 - Duel performance regression guards: the
+  Perf workflow compares each pull request, each push to main, and, on a
+  schedule, the last release, and `rake duel` compares local changes, with
+  the benchmarks in `duel/`.
+
 ### Changed
 
-- [kc] kettle-jem/template: updated 24 project files since the last release:
+- [kc] kettle-jem/template: updated 32 project files since the last release:
   - code and tests (2)
-  - dependencies (18)
-  - other (2)
-  - workflows (2)
+  - dependencies (21)
+  - documentation (1)
+  - other (4)
+  - workflows (4)
 
 - kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
