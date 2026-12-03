@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.23] - 2026-12-03
+
+- TAG: [v0.1.23][0.1.23t]
+- COVERAGE: 100.00% -- 421/421 lines in 11 files
+- BRANCH COVERAGE: 98.15% -- 53/54 branches in 11 files
+- 63.08% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 37 project files since the last release:
   - code and tests (2)
   - configuration (1)
@@ -39,17 +56,11 @@ Please file a bug if you notice a violation of semantic versioning.
   characters by removing duplicate sections, a hardcoded local path, and
   IDE-specific tool names.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.1.22] - 2026-11-27
 
@@ -476,7 +487,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - Add `Kettle::Rb::CompatMatrix` as the shared Ruby, engine, Rails, RuboCop,
   and RuboCop LTS compatibility source of truth for kettle-dev tooling.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.22...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.23...HEAD
+[0.1.23]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.22...v0.1.23
+[0.1.23t]: https://github.com/kettle-dev/kettle-rb/releases/tag/v0.1.23
 [0.1.22]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.21...v0.1.22
 [0.1.22t]: https://github.com/kettle-dev/kettle-rb/releases/tag/v0.1.22
 [0.1.21]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.20...v0.1.21
