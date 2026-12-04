@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.24] - 2026-12-03
+
+- TAG: [v0.1.24][0.1.24t]
+- COVERAGE: 100.00% -- 421/421 lines in 11 files
+- BRANCH COVERAGE: 98.15% -- 53/54 branches in 11 files
+- 63.08% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -37,14 +56,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false`) so macOS runner starvation does not turn the Current MRI badge red.
-
-### Deprecated
-
-### Removed
-
-### Fixed
-
-### Security
 
 ## [0.1.23] - 2026-12-03
 
@@ -503,7 +514,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - Add `Kettle::Rb::CompatMatrix` as the shared Ruby, engine, Rails, RuboCop,
   and RuboCop LTS compatibility source of truth for kettle-dev tooling.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.23...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.24...HEAD
+[0.1.24]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.23...v0.1.24
+[0.1.24t]: https://github.com/kettle-dev/kettle-rb/releases/tag/v0.1.24
 [0.1.23]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.22...v0.1.23
 [0.1.23t]: https://github.com/kettle-dev/kettle-rb/releases/tag/v0.1.23
 [0.1.22]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.21...v0.1.22
