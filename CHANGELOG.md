@@ -22,11 +22,22 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+- [kc] kettle-jem/template: updated 43 project files since the last release:
+  - code and tests (2)
+  - dependencies (19)
+  - other (2)
+  - workflows (20)
+
+- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
+  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
+
 ### Deprecated
 
 ### Removed
 
 ### Fixed
+
+- kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
 
 ### Security
 
