@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.26] - 2026-12-06
+
+- TAG: [v0.1.26][0.1.26t]
+- COVERAGE: 100.00% -- 421/421 lines in 11 files
+- BRANCH COVERAGE: 98.15% -- 53/54 branches in 11 files
+- 63.08% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 43 project files since the last release:
   - code and tests (2)
   - dependencies (19)
@@ -31,15 +48,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
-### Removed
-
 ### Fixed
 
 - kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
-
-### Security
 
 ## [0.1.25] - 2026-12-04
 
@@ -542,7 +553,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - Add `Kettle::Rb::CompatMatrix` as the shared Ruby, engine, Rails, RuboCop,
   and RuboCop LTS compatibility source of truth for kettle-dev tooling.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.25...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.26...HEAD
+[0.1.26]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.25...v0.1.26
+[0.1.26t]: https://github.com/kettle-dev/kettle-rb/releases/tag/v0.1.26
 [0.1.25]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.24...v0.1.25
 [0.1.25t]: https://github.com/kettle-dev/kettle-rb/releases/tag/v0.1.25
 [0.1.24]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.23...v0.1.24
