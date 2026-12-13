@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.28] - 2026-12-13
+
+- TAG: [v0.1.28][0.1.28t]
+- COVERAGE: 100.00% -- 421/421 lines in 11 files
+- BRANCH COVERAGE: 98.15% -- 53/54 branches in 11 files
+- 63.08% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 27 project files since the last release:
   - code and tests (2)
   - dependencies (19)
@@ -30,10 +47,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.
 
-### Deprecated
-
-### Removed
-
 ### Fixed
 
 - kettle-jem-template-20261212-004 - Refresh the appraisal-root lockfile after templating changes direct sibling wiring so release tooling can find the locked nomono bootstrap gem.
@@ -41,8 +54,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261212-005 - Generated `Appraisal.root.gemfile` now declares `gem "nomono"` outside the env-gated direct-sibling block (guarded by `!respond_to?(:generator_only)` and skipped below Ruby 3.2, nomono's own floor), so Bundler keeps nomono registry-locked in `Appraisal.root.gemfile.lock` across rewrites in every env while old-Ruby compatibility lanes can still bundle; previously the first plain-env `bundle` run dropped it and release bootstrap isolation failed with `Cannot isolate Gemfile bootstrap "nomono"`.
 
 - kettle-jem-template-20261212-006 - Generated `Appraisal.root.gemfile` loads `gemfiles/modular/templating.gemfile` under plain Bundler (`bundle check`/`install`/`update`) when `K_JEM_TEMPLATING=true` or `STRUCTUREDMERGE_DEV` is set, not only inside `generator_only`, so unreleased StructuredMerge siblings resolve outside Appraisal generation.
-
-### Security
 
 ## [0.1.27] - 2026-12-12
 
@@ -612,7 +623,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - Add `Kettle::Rb::CompatMatrix` as the shared Ruby, engine, Rails, RuboCop,
   and RuboCop LTS compatibility source of truth for kettle-dev tooling.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.27...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.28...HEAD
+[0.1.28]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.27...v0.1.28
+[0.1.28t]: https://github.com/kettle-dev/kettle-rb/releases/tag/v0.1.28
 [0.1.27]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.26...v0.1.27
 [0.1.27t]: https://github.com/kettle-dev/kettle-rb/releases/tag/v0.1.27
 [0.1.26]: https://github.com/kettle-dev/kettle-rb/compare/v0.1.25...v0.1.26
