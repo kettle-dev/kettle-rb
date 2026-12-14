@@ -10,7 +10,10 @@ template_state:
     kettle-jem/template:
     - ".github/COPILOT_INSTRUCTIONS.md"
     - ".github/copilot_instructions.md"
+    - CONTRIBUTING.md
+    - FUNDING.md
     - Gemfile
+    - README.md
     - Rakefile
     - gemfiles/modular/benchmark/vHEAD.gemfile
     - gemfiles/modular/changelog.gemfile
